@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Web Project 1</title>
+
+  <!-- Google font: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="HCL-Logo">
+    <div class="container header-inner">
+      <img src="Holmos.png" alt="HCL-Logo" class="HCL-logo">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title">Provide Quality Modernize Structure within client affordability </h1>
+        <p class="hero-tagline">Client expectations is the source of modern designs for Holmos Construction Ltd (HCLS).</p>
+        <a class="btn cta" href="services.html">Enter HCL</a>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="container divider" role="separator" aria-hidden="true"></div>
+
+    <!-- Features -->
+    <section class="features container" aria-label="Features">
+      <article class="feature-box">
+        <img src="steel-conmon-construction-material.jpg" alt="" class="feature-icon">
+        <h3 class="feature-title">Quality Construction</h3>
+        <p class="feature-desc">Durable materials and experienced teams for every projects.</p>
+      </article>
+
+      <article class="feature-box">
+        <img src="HC layout.png" alt="" class="feature-icon">
+        <h3 class="feature-title">Surveying</h3>
+        <p class="feature-desc">Accurate land surveys and layout planning services.</p>
+      </article>
+
+      <article class="feature-box">
+        <img src="HC design 1.png" alt="" class="feature-icon">
+        <h3 class="feature-title">Design & Consultancy</h3>
+        <p class="feature-desc">Smart, timeless designs built to last.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> FutureBuild Ltd</p>
+    </div>
+  </footer>
+
+  <script>
+    // set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
